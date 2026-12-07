@@ -1,11 +1,14 @@
-customtkinter
+customtkinter>=5.2
 tkinterdnd2
-Pillow
+Pillow>=10.0
 requests
 numpy
 scipy
 
-pyobjc-core
-pyobjc-framework-Cocoa
-pyobjc-framework-Quartz
-pyobjc-framework-Vision
+# Optional: iPhone-Fotos (HEIC) direkt öffnen
+pillow-heif
+
+pyobjc-core>=10.3
+pyobjc-framework-Cocoa>=10.3
+pyobjc-framework-Quartz>=10.3
+pyobjc-framework-Vision>=10.3
